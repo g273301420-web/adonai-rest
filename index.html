@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- For SEO -->
+  <!-- Primary SEO -->
+  <title>RESTAURANTE ADONAI</title>
+  <meta name="description" content="DinePro is a modern, responsive restaurant Bootstrap 5 template suitable for restaurants, cafés, bistros, and food businesses." />
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="PrettyCodes" />
+
+  <!-- Canonical (template placeholder) -->
+  <link rel="canonical" href="https://www.DinePro.com/index.html" />
+
+  <!-- Open Graph (Social Sharing) -->
+  <meta property="og:title" content="DinePro – Plantilla Bootstrap 5 para restaurantes modernos" />
+  <meta property="og:description" content="A clean and modern Bootstrap 5 restaurant website template." />
+  <meta property="og:image" content="assets/images/preview.jpg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png" />
+
+  <!-- Styles -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- Loader -->
+
+  <div class="loader-wrapper">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Loader End -->
+
+  <!-- Navbar -->
+
+  <nav class="navbar navbar-expand-lg fixed-top custom-navbar navbar-theme-light navbar-light">
+
+
+    <div class="container-fluid">
+
+     
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav items -->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+          <!-- Home -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" id="navbarHome" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Inicio
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarHome">
+              <li><a class="dropdown-item" href="index.html">Carrusel de inicio</a></li>
+              <li><a class="dropdown-item" href="home-image.html">Imagen de inicio</a></li>
+              <li><a class="dropdown-item" href="home-video.html">Video de inicio</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">Acerca de</a>
+          </li>
+
+          <!-- Menu -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarMenuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Menu
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarMenuDropdown">
+              <li><a class="dropdown-item" href="menu-classic.html">Menú Clásico</a></li>
+              <li><a class="dropdown-item" href="menu-showcase.html">Presentación del menú</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="reservation.html">Reserva</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">Blog</a>
+          </li>
+
+          <!-- Pages -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarPagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Páginas
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarPagesDropdown">
+              <li><a class="dropdown-item" href="gallery.html">Galería</a></li>
+              <li><a class="dropdown-item" href="our-chefs.html">Nuestros chefs</a></li>
+              <li><a class="dropdown-item" href="testimonials.html">Testimonios</a></li>
+              <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+              <li><a class="dropdown-item" href="blog-details.html">Detalles del blog</a></li>
+              <li><a class="dropdown-item" href="faq.html">Preguntas frecuentes</a></li>
+              <li><a class="dropdown-item" href="terms-and-conditions.html">Términos y condiciones</a></li>
+              <li><a class="dropdown-item" href="privacy-policy.html">política de privacidad</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contacto</a>
+          </li>
+
+        </ul>
+      </div>
+      <!-- Nav items end -->
+
+    </div>
+  </nav>
+
+  <!-- Navbar End -->
+
+
+  <!-- Home Carousel -->
+
+  <div id="homeCarousel" class="carousel slide hero-section theme-light carousel-fade" data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="background-image: url(./assets/images/banner1.webp);" data-bs-interval="3000">
+        <div class="hero-content-area">
+          <div class="hero-caption">
+            <h1 class="font-heading" data-aos="fade-up" data-aos-delay="0">RESTAURANTE ADONAI</h1>
+            <p data-aos="fade-up" data-aos-delay="200">ofrecemos una experiencia gastronómica única, combinando sabor, calidad y tradición en cada plato...</p>
+            <a href="menu-classic.html" class="btn btn-primary btn-wide btn-shine" data-aos="fade-up" data-aos-delay="400">Ver nuestro menú</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item" style="background-image: url(./assets/images/banner2.webp);" data-bs-interval="3000">
+        <div class="hero-content-area">
+          <div class="hero-caption">
+            <h1 class="font-heading" data-aos="fade-up" data-aos-delay="0">RESTAURANTE ADONAI</h1>
+            <p data-aos="fade-up" data-aos-delay="200"> Nuestro compromiso es brindar a nuestros clientes alimentos frescos, deliciosos y preparados con los más altos estándares de calidad, en un ambiente acogedor y familiar...</p>
+            <a href="menu-classic.html" class="btn btn-primary btn-wide btn-shine" data-aos="fade-up" data-aos-delay="400">Ver nuestro menú</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-item" style="background-image: url(./assets/images/banner3.webp);" data-bs-interval="3000">
+        <div class="hero-content-area">
+          <div class="hero-caption">
+            <h1 class="font-heading" data-aos="fade-up" data-aos-delay="0">RESTAURANTE ADONAI</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Disfruta de una amplia variedad de comidas, bebidas y especialidades pensadas para satisfacer todos los gustos. ¡Ven y vive momentos inolvidables junto a nosotros!</p>
+            <a href="menu-classic.html" class="btn btn-primary btn-wide btn-shine" data-aos="fade-up" data-aos-delay="400">Ver nuestro menú</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previo</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+
+  <!-- Home Carousel End -->
+
+  <!-- Home About -->
+
+  <section class="home-about sec-pad">
+    <div class="container">
+      <div class="row flex align-items-center justify-content-between">
+        <div class="col-md-6">
+          <div class="img-collage-wrap">
+            <img class="first" src="./assets/images/image1.webp" alt="" data-aos="fade-up" data-aos-delay="0">
+            <img class="second" src="./assets/images/image2.webp" alt="" data-aos="fade-up" data-aos-delay="100">
+            <img class="third" src="./assets/images/food10.webp" alt="" data-aos="fade-up" data-aos-delay="200">
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h2 class="mb-4 font-heading f-40" data-aos="fade-up" data-aos-delay="0">Acerca de Restaurante Adonai</h2>
+          <h4 class="mb-4 " data-aos="fade-up" data-aos-delay="100">Sabor, calidad y tradición en cada momento-2026</h4>
+          <p data-aos="fade-up" data-aos-delay="200">En Restaurante Adonai nos apasiona brindar una experiencia gastronómica excepcional, donde la calidad, el sabor y la atención al cliente son nuestra máxima prioridad. Desde nuestros inicios, hemos trabajado con dedicación para convertirnos en un lugar de encuentro para familias, amigos y visitantes que buscan disfrutar de una comida deliciosa en un ambiente agradable y acogedor.
+
+Nuestro restaurante se caracteriza por la preparación de platos elaborados con ingredientes frescos y cuidadosamente seleccionados, garantizando sabores auténticos que satisfacen los gustos más exigentes. Cada receta es preparada con esmero por nuestro equipo, combinando tradición, creatividad y excelencia culinaria.
+
+Más que un restaurante, somos un espacio donde se crean momentos especiales. Nos esforzamos por ofrecer una atención personalizada, un servicio de calidad y un entorno cómodo que permita a nuestros clientes disfrutar de una experiencia única en cada visita.</p>
+          <p data-aos="fade-up" data-aos-delay="300">
+            Nuestra misión es brindar alimentos de excelente calidad y un servicio excepcional que superen las expectativas de nuestros clientes. Nuestra visión es consolidarnos como uno de los restaurantes preferidos de la comunidad, reconocidos por nuestra pasión por la gastronomía, la innovación y el compromiso con la satisfacción de quienes nos visitan.
+
+Agradecemos la confianza de cada cliente que forma parte de nuestra historia y nos inspira a seguir creciendo día a día. En Restaurante Adonai, cada plato cuenta una historia, cada visita es una experiencia y cada cliente es parte de nuestra familia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Home About End -->
+
+  <!-- Our Chefs  -->
+
+  <section>
+    <div class="container sec-pad pt-0 pb-0">
+      <div class="row">
+        <div class="col-md-4">
+          <div class=" mb-5 mb-md-0 head1">
+            <h2 class="font-heading" data-aos="fade-up" data-aos-delay="0">Conoce a nuestros chefs profesionales</h2>
+            <p data-aos="fade-up" data-aos-delay="100">Nuestro equipo trabaja diariamente con entusiasmo y responsabilidad, cuidando cada detalle desde la selección de los ingredientes hasta el servicio en la mesa. Gracias a su esfuerzo y compromiso, logramos ofrecer sabores únicos, una atención excepcional y un ambiente acogedor para todos nuestros visitantes.
+            </p>
+            <p data-aos="fade-up" data-aos-delay="200">
+              Detrás de cada plato servido y de cada sonrisa compartida, existe un grupo de personas dedicadas a hacer de tu visita un momento especial. En Restaurante Adonai, nuestro equipo es el corazón de todo lo que hacemos.
+            </p>
+            <div class="carousel-btns pt-3">
+              <button class="btn btn-outline-primary me-2" type="button" data-bs-target="#chefCarousel" data-bs-slide="prev">
+                <i class="bi bi-chevron-left"></i>
+              </button>
+              <button class="btn btn-outline-primary" type="button" data-bs-target="#chefCarousel" data-bs-slide="next">
+                <i class="bi bi-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <div id="chefCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-inner">
+              <div class="carousel-item">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="card card-team">
+                      <div class="card-img-wrapper">
+                        <img src="./assets/images/chef1.webp" class="card-img-top" alt="">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">Gerardo Paredes</h5>
+                        <p class="card-text">Ayudante de cocina</p>
+                       
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="card card-team">
+                      <div class="card-img-wrapper">
+                        <img src="./assets/images/chef2.webp" class="card-img-top" alt="">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">Nehemias Romero</h5>
+                        <p class="card-text">Chef Principal</p>
+                        
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item active">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="card card-team">
+                      <div class="card-img-wrapper">
+                        <img src="./assets/images/chef3.webp" class="card-img-top" alt="">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">Saul Romero</h5>
+                        <p class="card-text">Chef Secundario</p>
+                        
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="card card-team">
+                      <div class="card-img-wrapper">
+                        <img src="./assets/images/chef5.webp" class="card-img-top" alt="">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">Carlos Paredes</h5>
+                        <p class="card-text">Chef Especialista</p>
+                        
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Chefs End -->
+
+  <!--   Our Menu  -->
+
+  <section class="our-menu sec-pad">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-10 offset-md-1">
+          <div class="text-center mb-5 head1">
+            <h2 class="font-heading" data-aos="fade-up" data-aos-delay="0">Nuestro menú</h2>
+            <p data-aos="fade-up" data-aos-delay="100">hemos preparado una selección especial de platos pensados para satisfacer todos los gustos y convertir cada comida en una experiencia inolvidable. Nuestro menú combina ingredientes frescos, sabores auténticos y recetas cuidadosamente elaboradas para ofrecer la mejor calidad en cada preparación.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6">
+
+          <div class="menu-item-one" data-aos="fade-up" data-aos-delay="0">
+            <img src="assets/images/food11.webp" alt="Grilled Mediterranean Octopus">
+            <div class="content-wrap">
+              <div class="title-wrap">
+                <h5>Pulpo mediterráneo a la parrilla</h5>
+                <span class="price">S/24</span>
+              </div>
+              <p>Pulpo tierno a la brasa servido con aceite de pimentón ahumado y patatas baby.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-one" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/images/food12.webp" alt="Classic Margherita Pizza">
+            <div class="content-wrap">
+              <div class="title-wrap">
+                <h5>Pizza Margarita Clásica</h5>
+                <span class="price">S/18</span>
+              </div>
+              <p>Salsa de tomate San Marzano, mozzarella fresca de búfala y hojas de albahaca aromática.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-one" data-aos="fade-up" data-aos-delay="200">
+            <img src="assets/images/food13.webp" alt="Truffle Wild Mushroom Risotto">
+            <div class="content-wrap">
+              <div class="title-wrap">
+                <h5>Risotto de trufa y setas silvestres</h5>
+                <span class="price">S/22</span>
+              </div>
+              <p>Arroz Arborio cocinado a fuego lento con setas porcini y terminado con ralladura de trufa.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-one" data-aos="fade-up" data-aos-delay="300">
+            <img src="assets/images/food14.webp" alt="Wagyu Beef Burger">
+            <div class="content-wrap">
+              <div class="title-wrap">
+                <h5>Hamburguesa de carne Wagyu</h5>
+                <span class="price">S/26</span>
+              </div>
+              <p>Hamburguesa de Wagyu prensada a mano con cebolla caramelizada, queso gruyère curado en cueva y pan brioche.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="menu-item-one" data-aos="fade-up" data-aos-delay="0">
+            <img src="assets/images/food15.webp" alt="Pan-Seared Sea Bass">
+            <div class="content-wrap">
+              <div class="title-wrap">
+                <h5>Lubina a la plancha</h5>
+                <span class="price">S/32</span>
+              </div>
+              <p>Lubina fresca salvaje sobre una cama de espárragos con infusión de limón y alcaparras.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-one" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/images/food16.webp" alt="Braised Lamb Shank">
+            <div class="content-wrap">
+              <div class="title-wrap">
+                <h5>Pierna de cordero estofada</h5>
+                <span class="price">S/29</span>
+              </div>
+              <p>Cordero cocinado a fuego lento durante 12 horas en una rica reducción de vino tinto con una deliciosa polenta cremosa.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-one" data-aos="fade-up" data-aos-delay="200">
+            <img src="assets/images/food17.webp" alt="Crispy Skin Duck Breast">
+            <div class="content-wrap">
+              <div class="title-wrap">
+                <h5>Pechuga de pato con piel crujiente</h5>
+                <span class="price">S/27</span>
+              </div>
+              <p>Pato glaseado con miel, acompañado de salsa de ciruelas especiadas y zanahorias baby asadas.</p>
+            </div>
+          </div>
+
+          <div class="menu-item-one" data-aos="fade-up" data-aos-delay="300">
+            <img src="assets/images/food19.webp" alt="Artisanal Cheese Board">
+            <div class="content-wrap">
+              <div class="title-wrap">
+                <h5>Tabla de quesos artesanales</h5>
+                <span class="price">S/19</span>
+              </div>
+              <p>Una selección de quesos locales e importados, panal de miel y galletas caseras.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--   Our Menu  End -->
+
+ 
+  <!-- Blog  -->
+
+  <section class="sec-pad">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-10 offset-md-1">
+          <div class="text-center mb-5 head1">
+            <h2 class="font-heading" data-aos="fade-up" data-aos-delay="0">Nuestro blog</h2>
+            <p data-aos="fade-up" data-aos-delay="100">Bienvenido al Blog de Restaurante Adonai, un espacio creado para compartir noticias, recomendaciones, novedades y todo lo relacionado con el apasionante mundo de la gastronomía. Aquí encontrarás contenido interesante sobre nuestros platos, consejos culinarios, ingredientes especiales, eventos y mucho más.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="card card-blog">
+            <div class="card-img-wrapper">
+              <img src="./assets/images/image10.webp" class="card-img-top" alt="">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Nuestros Platos Más Populares</h5>
+              <p class="card-text">Descubre las especialidades favoritas de nuestros clientes, preparadas con ingredientes frescos y el auténtico sabor que caracteriza a Restaurante Adonai. Cada plato es una experiencia única que invita a volver.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <span>Ene 20, 2026</span>
+                <a href="blog-details.html" class="link-opacity-75-hover btn-link text-end">leer más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card card-blog">
+            <div class="card-img-wrapper">
+              <img src="./assets/images/image11.webp" class="card-img-top" alt="">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">La Calidad en Cada Ingrediente</h5>
+              <p class="card-text">En Restaurante Adonai seleccionamos cuidadosamente cada ingrediente para garantizar frescura, sabor y calidad en todas nuestras preparaciones. Nuestro compromiso es ofrecer lo mejor a nuestros clientes.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <span>Ene 20, 2026</span>
+                <a href="blog-details.html" class="link-opacity-75-hover btn-link text-end">leer más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card card-blog ">
+            <div class="card-img-wrapper">
+              <img src="./assets/images/image12.webp" class="card-img-top" alt="">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Un Ambiente Ideal para Compartir</h5>
+              <p class="card-text">Disfruta de momentos inolvidables en un espacio cómodo, acogedor y familiar. Restaurante Adonai es el lugar perfecto para reuniones, celebraciones y experiencias gastronómicas especiales.</p>
+              <div class="d-flex align-items-center justify-content-between">
+                <span>Ene 20, 2026</span>
+                <a href="blog-details.html" class="link-opacity-75-hover btn-link text-end">leer más</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog End  -->
+
+  <!-- Footer -->
+
+  <footer class="footer-one">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-lg-3">
+          <h5 class="mb-4 text-primary">Enlaces rápidos</h5>
+          <ul class="footer-links">
+            <li><a href="index.html" class="btn-link">Inicio</a></li>
+            <li><a href="about.html" class="btn-link">Acerca de</a></li>
+            <li><a href="menu-classic.html" class="btn-link">Menú clásico</a></li>
+            <li><a href="menu-showcase.html" class="btn-link">Presentación del menú</a></li>
+            <li><a href="reservation.html" class="btn-link">Reserva</a></li>
+            <li><a href="gallery.html" class="btn-link">Galería</a></li>
+            <li><a href="contact.html" class="btn-link">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h5 class="mb-4 text-primary">Enlaces rápidos</h5>
+          <ul class="footer-links">
+            <li><a href="testimonials.html" class="btn-link">Testimonios</a></li>
+            <li><a href="our-chefs.html" class="btn-link">Nuestros chefs</a></li>
+            <li><a href="blog.html" class="btn-link">Blog</a></li>
+            <li><a href="blog-details.html" class="btn-link">Detalles del blog</a></li>
+            <li><a href="faq.html" class="btn-link">Preguntas frecuentes</a></li>
+            <li><a href="terms-and-conditions.html" class="btn-link">Términos y condiciones</a></li>
+            <li><a href="privacy-policy.html" class="btn-link">política de privacidad</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h5 class="mb-4 text-primary">Horario de apertura</h5>
+          <ul class="timing-list">
+            <li>Lunes<span>Cerrado</span></li>
+            <li>Martes<span>10:00AM - 11:00 PM</span></li>
+            <li>Miercoles<span>10:00AM - 11:00 PM</span></li>
+            <li>Jueves<span>10:00AM - 11:00 PM</span></li>
+            <li>Viernes<span>10:00AM - 11:00 PM</span></li>
+            <li>Sabado<span>10:00AM - 11:00 PM</span></li>
+            <li>Domingo<span>10:00AM - 11:00 PM</span></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h5 class="mb-4 text-primary">Encuéntranos</h5>
+          <p class="text-white-50">
+            Calle 28 de Julio, me 16 lote 04,<br>
+            Limoncarro, Perú
+          </p>
+          <p class="text-white-50">
+            Email: olgaparedes@gmail.com<br>
+            Telefono: +51 900 648 052
+          </p>
+         
+        </div>
+
+      </div>
+
+      <hr class="mt-5 mb-4 border-secondary">
+
+      <div class="row copyright">
+        <div class="col-md-6 text-md-start">
+          <p class="mb-0">2026 Restaurante Adonai</p>
+        </div>
+        <div class="col-md-6 d-flex justify-content-md-end mt-3 mt-md-0">
+          <a href="terms-and-conditions.html" class="btn-link">Términos y condiciones</a>
+          <span class="pipe-separator">|</span>
+          <a href="privacy-policy.html" class="btn-link">política de privacidad</a>
+        </div>
+      </div>
+  </footer>
+
+  <!-- Footer End -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>
